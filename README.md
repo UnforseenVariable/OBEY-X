@@ -6,8 +6,8 @@
 
 **[Download the latest release →](../../releases/latest)**
 
-- **`OBEY-X-Setup-1.0.0.exe`**: the installer (recommended). It needs no admin rights and can add a desktop shortcut and start with Windows.
-- **`OBEY-X-REDLINE-1.0.0.zip`**: a portable version. Unzip it anywhere and run `OBEYX.exe`.
+- **`OBEY-X-Setup-<version>.exe`**: the installer (recommended). It needs no admin rights and can add a desktop shortcut and start with Windows. Running a newer installer updates in place and keeps your settings.
+- **`OBEY-X-REDLINE-<version>.zip`**: a portable version. Unzip it anywhere and run `OBEYX.exe`.
 
 Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 
