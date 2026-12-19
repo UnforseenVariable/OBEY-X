@@ -19,6 +19,7 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **HUD Builder:** drag every HUD element where you want it, with presets.
 - **Hotkeys and cycle groups:** jump to any pilot, or cycle through ordered groups. Drag-and-drop rotation editor.
 - **Combat Logs:** after-action reports from your game logs. DPS per pilot and for the whole fleet, damage dealt and taken, reps, charts, a Discord summary and CSV export.
+- **Intel:** wormhole and system intel for every pilot you run. Class, effect, statics, kills and residents, plus Local threat alerts (CYNO, BLOPS, SUPER…) read from your chat logs, shown as a tag on your thumbnails and in a tray alert. Optional local killmail history.
 - **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
 - **Profiles** for different setups.
 
