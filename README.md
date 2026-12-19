@@ -29,6 +29,8 @@ OBEY-X was built with the help of AI. Most of its code, design and testing were 
 
 ## Credits
 
+- Wormhole statics data: [Anoikis](https://anoik.is).
+
 OBEY-X is based on [EVE-APM-Preview](https://github.com/mrmjstc/eve-apm-preview) by mrmjstc (MIT). It uses the Qt framework (LGPL v3). See `LICENSE.txt` in the download.
 
 EVE Online and the EVE logo are the registered trademarks of CCP hf. OBEY-X is not affiliated with or endorsed by CCP hf.
