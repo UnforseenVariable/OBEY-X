@@ -22,6 +22,10 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
 - **Profiles** for different setups.
 
+## Built with AI
+
+OBEY-X was built with the help of AI. Most of its code, design and testing were done by AI coding agents (Claude by Anthropic), directed and reviewed by a human. Every release passes an automated test suite, but please [report anything that looks off](../../issues/new).
+
 ## Credits
 
 OBEY-X is based on [EVE-APM-Preview](https://github.com/mrmjstc/eve-apm-preview) by mrmjstc (MIT). It uses the Qt framework (LGPL v3). See `LICENSE.txt` in the download.
