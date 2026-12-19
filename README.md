@@ -1,0 +1,30 @@
+# OBEY-X
+
+**Live client thumbnails, hotkeys and combat insight for EVE Online multiboxers.** Black & red, built for fleets of 5 to 30+ clients.
+
+## Download
+
+**[Download the latest release →](../../releases/latest)**
+
+- **`OBEY-X-Setup-1.0.0.exe`**: the installer (recommended). It needs no admin rights and can add a desktop shortcut and start with Windows.
+- **`OBEY-X-REDLINE-1.0.0.zip`**: a portable version. Unzip it anywhere and run `OBEYX.exe`.
+
+Requires Windows 10 or 11 (64-bit). Everything it needs is included.
+
+> **"Windows protected your PC"?** OBEY-X isn't code-signed yet, so Windows SmartScreen warns about new downloads. Click **More info → Run anyway**.
+
+## Features
+
+- **Live thumbnails** of every EVE client, with a combat HUD: DPS, event tags (Scram, Pointed, Jammed, Neut…), system name and hotkey.
+- **HUD Builder:** drag every HUD element where you want it, with presets.
+- **Hotkeys and cycle groups:** jump to any pilot, or cycle through ordered groups. Drag-and-drop rotation editor.
+- **Key carry-over:** keep a held key (like lock target) working when you switch clients.
+- **Combat Logs:** after-action reports from your game logs. DPS per pilot and for the whole fleet, damage dealt and taken, reps, charts, a Discord summary and CSV export.
+- **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
+- **Profiles** for different setups.
+
+## Credits
+
+OBEY-X is based on [EVE-APM-Preview](https://github.com/mrmjstc/eve-apm-preview) by mrmjstc (MIT). It uses the Qt framework (LGPL v3). See `LICENSE.txt` in the download.
+
+EVE Online and the EVE logo are the registered trademarks of CCP hf. OBEY-X is not affiliated with or endorsed by CCP hf.

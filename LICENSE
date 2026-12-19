@@ -1,0 +1,61 @@
+OBEY-X REDLINE: Licensing Information
+=====================================
+
+OBEY-X uses components under different licenses:
+
+1. OBEY-X application code (MIT License)
+2. Qt Framework (LGPL v3)
+
+---
+
+## 1. OBEY-X
+
+MIT License
+
+Copyright (c) 2026 OBEY-X
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. Qt Framework
+
+OBEY-X uses the Qt Framework, licensed under the GNU Lesser General Public
+License (LGPL) version 3. Qt is Copyright (C) The Qt Company Ltd. and other
+contributors.
+
+- Qt is dynamically linked: the Qt DLLs shipped next to OBEYX.exe can be
+  replaced with your own builds of the same Qt version.
+- Qt source code: https://download.qt.io/official_releases/qt/
+- LGPL v3 text: https://www.gnu.org/licenses/lgpl-3.0.html
+
+---
+
+## Attribution
+
+OBEY-X is based on EVE-APM-Preview, Copyright (c) 2025 mrmjstc, used under the
+MIT License above.
+
+---
+
+## Notices
+
+EVE Online and the EVE logo are the registered trademarks of CCP hf. All rights
+are reserved worldwide. All other trademarks are the property of their
+respective owners. OBEY-X is not affiliated with or endorsed by CCP hf.
