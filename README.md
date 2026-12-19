@@ -18,7 +18,6 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **Live thumbnails** of every EVE client, with a combat HUD: DPS, event tags (Scram, Pointed, Jammed, Neut…), system name and hotkey.
 - **HUD Builder:** drag every HUD element where you want it, with presets.
 - **Hotkeys and cycle groups:** jump to any pilot, or cycle through ordered groups. Drag-and-drop rotation editor.
-- **Key carry-over:** keep a held key (like lock target) working when you switch clients.
 - **Combat Logs:** after-action reports from your game logs. DPS per pilot and for the whole fleet, damage dealt and taken, reps, charts, a Discord summary and CSV export.
 - **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
 - **Profiles** for different setups.
