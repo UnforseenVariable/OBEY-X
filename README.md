@@ -19,9 +19,14 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **HUD Builder:** drag every HUD element where you want it, with presets.
 - **Hotkeys and cycle groups:** jump to any pilot, or cycle through ordered groups. Drag-and-drop rotation editor.
 - **Combat Logs:** after-action reports from your game logs. DPS per pilot and for the whole fleet, damage dealt and taken, reps, charts, a Discord summary and CSV export.
-- **Intel:** wormhole and system intel for every pilot you run. Class, effect, statics, kills and residents, plus Local threat alerts (CYNO, BLOPS, SUPER…) read from your chat logs, shown as a tag on your thumbnails and in a tray alert. Optional local killmail history.
+- **Intel:** wormhole and system intel for every pilot you run. Class, effect, statics, kills and residents, plus Local threat alerts (CYNO, BLOPS, SUPER…) read from your chat logs, with a tray alert and an optional tag on your thumbnails. Optional local killmail history.
+- **Characters:** link your pilots through EVE's official login to see location, ship, skill queue and wallet for all of them, logged in or not.
+- **Fleet Command:** run your fleet from one page. Invite, move, promote and kick pilots, and save whole fleet setups to form again.
+- **Assets:** search everything your linked pilots own, by place, pilot or item.
 - **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
 - **Profiles** for different setups.
+
+Linking characters is optional. You sign in on EVE's own site, OBEY-X never sees your password, and logins are stored encrypted on your PC.
 
 ## Built with AI
 
