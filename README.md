@@ -20,6 +20,7 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **Hotkeys and cycle groups:** jump to any pilot, or cycle through ordered groups. Drag-and-drop rotation editor.
 - **Combat Logs:** after-action reports from your game logs. DPS per pilot and for the whole fleet, damage dealt and taken, reps, charts, a Discord summary and CSV export.
 - **Intel:** wormhole and system intel for every pilot you run. Class, effect, statics, kills and residents, plus Local threat alerts (CYNO, BLOPS, SUPER…) read from your chat logs, with a tray alert and an optional tag on your thumbnails. Optional local killmail history.
+- **New Eden map:** an interactive map of every region. Sovereignty, traffic, ratting, incursions and more as filters you turn on, a skyhook raid list with time left and estimated value, your pilots on the map, and a right-click menu for destinations and cyno range.
 - **Characters:** link your pilots through EVE's official login to see location, ship, skill queue and wallet for all of them, logged in or not.
 - **Fleet Command:** run your fleet from one page. Invite, move, promote and kick pilots, and save whole fleet setups to form again.
 - **Assets:** search everything your linked pilots own, by place, pilot or item.
