@@ -24,6 +24,7 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 - **Characters:** link your pilots through EVE's official login to see location, ship, skill queue and wallet for all of them, logged in or not.
 - **Fleet Command:** run your fleet from one page. Invite, move, promote and kick pilots, and save whole fleet setups to form again.
 - **Assets:** search everything your linked pilots own, by place, pilot or item.
+- **EVE Settings:** copy EVE's own settings (overview, windows, chat, shortcuts and more) from one pilot to others, and build custom probe formations. Every copy makes a backup first.
 - **Borders and highlights** for the active client, per-pilot colours, and a tray panel.
 - **Profiles** for different setups.
 
