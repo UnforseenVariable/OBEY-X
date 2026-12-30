@@ -30,6 +30,34 @@ Requires Windows 10 or 11 (64-bit). Everything it needs is included.
 
 Linking characters is optional. You sign in on EVE's own site, OBEY-X never sees your password, and logins are stored encrypted on your PC.
 
+## Privacy
+
+OBEY-X has no ads, no tracking and no account. We don't collect anything about you.
+
+**Stays on your PC**
+
+- Your profiles, combat reports and intel notes, in folders next to `OBEYX.exe`.
+- Your EVE logins and your Claude API key, if you add them. Both are encrypted for your Windows account.
+- Backups of your EVE settings. They can hold chat channel passwords, so don't share them.
+
+**Read on your PC**
+
+- EVE's game and chat logs, for the HUD, Combat Logs and Intel.
+- The clipboard, to spot a pilot list or structure copied from EVE. Other text is ignored. Turn it off with **Watch the Clipboard** in the Intel settings.
+
+**Sent over the internet**
+
+| Service | What for | When |
+|---|---|---|
+| EVE Online (CCP) | Pilot, system and market lookups, pictures, and your linked characters | Intel, map and market features; characters only if you link them |
+| zKillboard | Kills for the systems and pilots you look at, and the live kill feed | While **zKillboard** is on in the Intel settings |
+| EVE Ref | Public history files | The map's past hours, and killmail history if you turn it on |
+| GitHub | Update check and planet templates | When you use them |
+| A raid server | Downloads raid history; nothing about you is sent | Only if you paste a raid server link |
+| Claude (Anthropic) | Your question and the OBEY-X data needed to answer it, which can include pilot names | Only if you add your own API key and ask something. You choose what it can read |
+
+Like any website, these services see your IP address. **Network Intel** in the Intel settings turns off Intel's online lookups.
+
 ## Built with AI
 
 OBEY-X was built with the help of AI. Most of its code, design and testing were done by AI coding agents (Claude by Anthropic), directed and reviewed by a human. Every release passes an automated test suite, but please [report anything that looks off](../../issues/new).
